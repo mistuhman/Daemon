@@ -71,7 +71,7 @@ source of truth:
 | tag on HEAD | `1.2.3` |
 | commits since tag | `1.2.3+4.g<sha>` |
 | no tags | `0.0.0+<YYYYMMDD>.g<sha>` |
-| uncommitted changes | `…​.dirty` suffix |
+| uncommitted changes | `….dirty` suffix |
 
 Override with `VERSION=…` (env or `make exe VERSION=…`).
 
